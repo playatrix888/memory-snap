@@ -1,0 +1,36 @@
+{
+  "name": "memory-snap",
+  "version": "1.0.0",
+  "description": "CLI tool for taking and managing AI agent memory snapshots",
+  "main": "dist/index.js",
+  "bin": {
+    "memory-snap": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts"
+  },
+  "keywords": [
+    "cli",
+    "agent",
+    "memory",
+    "snapshot",
+    "debugging"
+  ],
+  "author": "PLAYALEGION",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "commander": "^12.1.0",
+    "chalk": "^4.1.2",
+    "diff": "^5.2.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.2",
+    "@types/diff": "^5.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
